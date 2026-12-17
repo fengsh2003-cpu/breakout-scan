@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T21:51:36+00:00",
- "trade_date": "2026-12-16",
+ "generated_at": "2026-12-17T13:35:47+00:00",
+ "trade_date": "2026-12-17",
  "rules_version": "v1 (2026-09-02)",
- "scanned": 0,
+ "scanned": 1970,
  "rules": {
   "breakout_lookback": 20,
   "vol_mult": 2.0,
